@@ -1,0 +1,12 @@
+[package]
+name = "unicode-ident"
+version = "1.0.5+gate"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[lib]
+path = "lib.rs"
+
+[dependencies]
+unicode-xid = "=0.2.6"

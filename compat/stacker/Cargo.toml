@@ -1,0 +1,9 @@
+[package]
+name = "stacker"
+version = "0.1.25+gate"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[lib]
+path = "lib.rs"

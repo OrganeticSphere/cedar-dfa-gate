@@ -1,0 +1,9 @@
+[package]
+name = "parking_lot"
+version = "0.12.5+gate"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[lib]
+path = "lib.rs"
